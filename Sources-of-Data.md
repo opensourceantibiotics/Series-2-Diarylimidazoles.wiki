@@ -3,3 +3,5 @@
 [Fahima Idiris' ELN](https://au-mynotebook.labarchives.com/share/Fahima%2520Idiris/NTc4LjV8NjQyODkvNDQ1L1RyZWVOb2RlLzIxMzEzMTY2MjJ8MTQ2OC41)
 
 [Synthetic procedures and characterisation data inherited from Álvaro Lorente Macías](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/Procedures%20ALM-DAI.pdf)
+
+[Spectra of ALM-DAI compounds ](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/Spectra%20ALM-DAI.pdf)
