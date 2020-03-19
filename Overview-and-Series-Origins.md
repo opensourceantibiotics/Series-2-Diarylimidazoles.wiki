@@ -18,4 +18,7 @@ Important SAR observations from the focused array compounds:
 
 _Further evaluation of **OSA_000822**_
 The clearance of the most potent compound, **OSA_000822**, was evaluated and MLM Clint = 1170 ml/min/kg (very high).The XenoSite web-based prediction tool was used to identify potential metabolic hotspots:
+
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/MetaSite.PNG)
+
+Addressing this metabolic liability will be a major focus of medicinal chemistry efforts going forward.
