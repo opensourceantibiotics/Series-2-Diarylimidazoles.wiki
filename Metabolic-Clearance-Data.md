@@ -1,3 +1,5 @@
+_Metabolism of **OSA_000822**_
+
 The metabolic clearance of lead compound **OSA_000822** was evaluated and found to be very high.
 
 MRSA MIC = 2 ug/mL
@@ -8,4 +10,15 @@ The [MetaSite metabolism prediction tool](https://www.moldiscovery.com/software/
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/MetaSite.PNG)
 
-Thiophenes in particular are prone to CYP-mediated oxidation and the creation of metabolites that may react with nucleophiles present in biological systems. In addition to accelerating clearance, the products of these reactions are potentially toxic at high doses (Reference: https://www.ncbi.nlm.nih.gov/pubmed/25014778).
+Thiophenes in particular are prone to CYP-mediated oxidation and the creation of metabolites that may react with nucleophiles present in biological systems. In addition to accelerating clearance, the products of these reactions are potentially toxic at high doses (Reference: https://www.ncbi.nlm.nih.gov/pubmed/25014778). One of the major goals of this project is to address the metabolic liabilities of this compound.
+
+https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Thiophene_metabolism.jpg
+
+_Metabolic clearance assays_
+
+Currently, there is funding available for: 
+
+* _In vitro_ microsomal clearance assays and kinetic solubility assays for **9 compounds**; and
+* _In vivo_ PK studies measuring %F, half-life, Vd, and clearance for **1 compound** with _iv_ and _po_ administration.
+
+These assays will be performed at Monash University.
