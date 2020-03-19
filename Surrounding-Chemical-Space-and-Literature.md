@@ -1,4 +1,4 @@
-_Literature Data for **SB-400868_**
+_Literature Data for **SB-400868**_
 
 * First synthesized by GSK as a part of a series of ALK inhibitors targeting fibrosis. [Published](10.1021/jm010493y) in _J. Med. Chem._
 * Included in a computational study looking at a pharmacophore model for ALK inhibitors. [Published](https://www.ncbi.nlm.nih.gov/pubmed/19640613) in _Eur. J. Med. Chem._
