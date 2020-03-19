@@ -1,6 +1,7 @@
 The metabolic clearance of lead compound **OSA_000822** was evaluated and found to be very high.
 
 MRSA MIC = 2 ug/mL
+
 MLM Clint = 1170 mL/min/kg
 
 The [MetaSite metabolism prediction tool](https://www.moldiscovery.com/software/metasite/) was used to evaluate potential metabolic hotspots.
