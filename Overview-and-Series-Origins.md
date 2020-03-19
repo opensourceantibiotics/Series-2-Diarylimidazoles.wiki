@@ -10,3 +10,9 @@ _Focused array compounds_
 The MIC values of the 18 compounds synthesized in the initial focused array are shown below.
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array.jpg)
 
+Important SAR observations from the focused array compounds:
+* 2-Pyridyl ring is essential for activity (**ALM-DAI-20** and **-21** are inactive). This trend was also observed for ALK activity.
+* Imidazole core – Loss in activity with increase in polarity (ALM-DAI-19 – imidazolepyridine). Fused aliphatic rings seem to be favored over aromatic.
+* Most potent compound – 5-benzothienyl (**ALM-DAI-28**, MIC = 2 µg/mL)
+* Other active compounds – have sulfur substitution on the same ring (**ALM-DAI-30**, **-32**, **-36**) or have a benzofuran (**ALM-DAI-27** and **-35**).
+
