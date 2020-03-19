@@ -17,6 +17,7 @@ Important SAR observations from the focused array compounds:
 * Other active compounds – have sulfur substitution on the same ring (**OSA_824**, **826**, **830**) or have a benzofuran (**OSA_000827** and **829**).
 
 _Further evaluation of **OSA_000822**_
+
 The clearance of the most potent compound, **OSA_000822**, was evaluated and MLM Clint = 1170 ml/min/kg (very high).The XenoSite web-based prediction tool was used to identify potential metabolic hotspots:
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/MetaSite.PNG)
