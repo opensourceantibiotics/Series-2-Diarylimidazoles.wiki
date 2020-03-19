@@ -6,4 +6,6 @@
 
 [Spectra of ALM-DAI compounds ](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/Spectra%20ALM-DAI.pdf)
 
+[Google Doc for characterisation of all OSA series 2 compounds ](https://docs.google.com/document/d/1uZO1TvXbm3wdYuugnJp-YGM4ZkDjaTF-1izKUnvz4f4/edit?usp=sharing)
+
 [Spreadsheet of all OSA compounds ](https://docs.google.com/spreadsheets/d/168-a1_l51Nfbms67eG8zU8p-EhEtEO26FUzRInbu7fY/edit?usp=sharing)
