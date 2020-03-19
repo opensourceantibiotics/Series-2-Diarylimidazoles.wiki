@@ -11,8 +11,11 @@ The MIC values of the 18 compounds synthesized in the initial focused array are 
 https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array.jpg
 
 Important SAR observations from the focused array compounds:
+* Most potent compound – 5-benzothienyl (**OSA_000822**, MIC = 2 µg/mL)
 * 2-Pyridyl ring is essential for activity (**OSA_000816** and **817** are inactive). This trend was also observed for ALK activity.
 * Imidazole core – Loss in activity with increase in polarity (**OSA_000815** vs **814**). Fused aliphatic rings seem to be favored over aromatic (**OSA_000818** vs **814**).
-* Most potent compound – 5-benzothienyl (**OSA_000822**, MIC = 2 µg/mL)
 * Other active compounds – have sulfur substitution on the same ring (**OSA_824**, **826**, **830**) or have a benzofuran (**OSA_000827** and **829**).
 
+_Further evaluation of **OSA_000822**_
+The clearance of the most potent compound, **OSA_000822**, was evaluated and MLM Clint = 1170 ml/min/kg (very high).The XenoSite web-based prediction tool was used to identify potential metabolic hotspots:
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/MetaSite.PNG)
