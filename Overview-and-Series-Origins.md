@@ -8,7 +8,7 @@ _Early SAR elaboration and screening_
 _Focused array compounds_
 
 The MIC values of the 18 compounds synthesized in the initial focused array are shown below.
-https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array.jpg
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array.jpg)
 
 Important SAR observations from the focused array compounds:
 * Most potent compound – 5-benzothienyl (**OSA_000822**, MIC = 2 µg/mL)
