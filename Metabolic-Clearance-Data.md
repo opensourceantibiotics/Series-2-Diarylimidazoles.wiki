@@ -1,4 +1,4 @@
-_Metabolism of **OSA_000822**_
+## Metabolism of **OSA_000822**
 
 The metabolic clearance of lead compound **OSA_000822** was evaluated and found to be very high.
 
@@ -14,7 +14,7 @@ Thiophenes in particular are prone to CYP-mediated oxidation and the creation of
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Thiophene_metabolism.jpg)
 
-_Metabolic clearance assays_
+## Metabolic clearance assays
 
 Currently, there is funding available for: 
 
