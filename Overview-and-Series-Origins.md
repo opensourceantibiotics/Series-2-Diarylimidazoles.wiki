@@ -10,7 +10,7 @@ _Focused array compounds_
 The MIC values (ug/mL) of the 18 compounds synthesized in the initial focused array are shown below.
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array.jpg)
 
-SAR observations from the focused array compounds:
+_SAR observations from the focused array compounds_
 * Most potent compound – 5-benzothienyl (**OSA_000822**, MIC = 2 µg/mL)
 * Other active compounds have sulfur substitution on the same ring (**OSA_824**, **826**, **830**) or have a benzofuran (**OSA_000827** and **829**).
 * 2-Pyridyl ring is essential for activity (**OSA_000816** and **817** are inactive). This trend was also observed for ALK activity.
