@@ -14,3 +14,5 @@
 
 ## Molecules
 [Spreadsheet of all OSA compounds ](https://docs.google.com/spreadsheets/d/168-a1_l51Nfbms67eG8zU8p-EhEtEO26FUzRInbu7fY/edit?usp=sharing)
+
+All OSA series 2 compounds should be assigned an OSA ID and added to the master sheet. Once evaluated, biological data for series 2 compounds should be summarised in a separate tab. 
