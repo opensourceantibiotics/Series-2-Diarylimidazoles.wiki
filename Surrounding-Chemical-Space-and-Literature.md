@@ -8,12 +8,24 @@
 
 ## Synthesis and Biological Activity of 4,5-Diaryl-imidazoles
 
-[Synthesis and biological activity of vicinal diaryl-substituted 1H-imidazoles](https://doi.org/10.1016/j.tet.2007.02.075) - Bellina, F.; Cauteruccio, S.; Rossi, R. Tetrahedron (2007), 63: 4571-4624.
+1. [Synthesis and biological activity of vicinal diaryl-substituted 1H-imidazoles](https://doi.org/10.1016/j.tet.2007.02.075) - Bellina, F.; Cauteruccio, S.; Rossi, R. _Tetrahedron_, 2007, **63**, 4571-4624.
 
-[Imidazoles as Promising Scaffolds for Antibacterial Activity: A Review](10.2174/13895575113136660091) - Rani, N.; Sharma, A.; Singh, R., Mini-Reviews in Medicinal Chemistry (2013), 13, 1812-1835
+**Notes:** Comprehensive review of the synthesis of all diaryl imidazole isomers and their biological activity. Most were active as kinase inhibitors, with some as COX-2 inhibitors. Only one paragraph reports antibacterial activity. The lead compound in this project came from one of the kinase projects out of SmithKline Beecham (SB) which later became GlaxoSmithKline (GSK). GSK has been active in tropical and neglected disease research- providing screens and libraries for some investigators. Other companies with examples in the chapter are Merck and RWJ.
 
-[Synthesis and antibacterial activity of novel and potent DNA gyrase inhibitors with azole ring](https://doi.org/10.1016/j.bmc.2004.08.010) - Tanitame, A.; Oyamada, Y.; Ofuji, K.; Fujimoto, M.; Suzuki, K.; Ueda, T.; Terauchi, H.; Kawasaki, M.; Nagai, K.; Wachi, M.; Yamagishi, J. Bioorg. Med. Chem. (2004), 12, 5515-5524.
+2. [Imidazoles as Promising Scaffolds for Antibacterial Activity: A Review](10.2174/13895575113136660091) - Rani, N.; Sharma, A.; Singh, R., _Mini-Reviews in Medicinal Chemistry_, 2013, **13**, 1812-1835.
 
-[Synthesis and antibacterial activity of a novel series of DNA gyrase inhibitors: 5-[(E)-2-arylvinyl]pyrazoles](https://doi.org/10.1016/j.bmcl.2005.06.103) - Tanitame, A.; Oyamada, Y.; Ofuji, K.; Terauchi, H.; Kawasaki, M.; Wachi, M.; Yamaaguchi, J.-I., Bioorg. Med. Chem. Lett. (2005) 15; 4299-4303. 
+**Notes:** This review covers the field of substituted imidazoles as antibacterial agents, but it also includes the di(tri)aryl imidazoles as a subclass. In that regard, it intersects reference 1 and includes some of the compounds listed there, but also a number not covered by that review but which are still relevant. _The review is limited sometimes by its references to levels of activity, i.e., not specific data._
 
-[Discovery of BMS-986260, a Potent, Selective, and Orally Bioavailable TGFβR1 Inhibitor as an Immuno-oncology Agent](https://pubs.acs.org/doi/abs/10.1021/acsmedchemlett.9b00552?journalCode=amclct&quickLinkVolume=11&quickLinkPage=172&selectedTab=citation&volume=11) - Velaparthi, U. et al, ACS Med. Chem. Lett. 2020, 11, 172−178.
+3. [Synthesis and antibacterial activity of novel and potent DNA gyrase inhibitors with azole ring](https://doi.org/10.1016/j.bmc.2004.08.010) - Tanitame, A.; Oyamada, Y.; Ofuji, K.; Fujimoto, M.; Suzuki, K.; Ueda, T.; Terauchi, H.; Kawasaki, M.; Nagai, K.; Wachi, M.; Yamagishi, _J. Bioorg. Med. Chem._, 2004, **12**, 5515-5524.
+
+**Notes:** This article describes the synthesis and evaluation of pyrazole, oxazole and imidazole derivatives as antibacterial agents. Of interest are the imidazole agents which are active at the 2-4µg/mL level against gram(-) and gram (+) bacteria as well as against MRSA and efflux pump mutants. A brief study suggests that these compounds may be inhibitors of DNA gyrase and/or Topoisomerase IV enzymes.
+_The question is why no further studies were done if these compounds were easy to make and active._
+
+
+4. [Synthesis and antibacterial activity of a novel series of DNA gyrase inhibitors: 5-[(E)-2-arylvinyl]pyrazoles](https://doi.org/10.1016/j.bmcl.2005.06.103) - Tanitame, A.; Oyamada, Y.; Ofuji, K.; Terauchi, H.; Kawasaki, M.; Wachi, M.; Yamaaguchi, J.-I., _Bioorg. Med. Chem. Lett_, 2005, **15**, 4299-4303. 
+
+**Notes:** This is a follow-on to reference 3 using a similar scaffold but a different pendant group. Introduction of a vinyl group between the core heterocycle and the aromatic group gives compounds with similar but not significantly improved biological potency. Compounds are still moderately active against gram (-) and gram(+) organisms including resistant strains. Mechanism of action may be against DNA gyrase and Topoisomerase IV enzymes. _This suggests that in exploring structural modifications based on the ALM technology, one could consider Arylvinyl boronic acids(esters) as well._
+
+5. [Discovery of BMS-986260, a Potent, Selective, and Orally Bioavailable TGFβR1 Inhibitor as an Immuno-oncology Agent](https://pubs.acs.org/doi/abs/10.1021/acsmedchemlett.9b00552?journalCode=amclct&quickLinkVolume=11&quickLinkPage=172&selectedTab=citation&volume=11) - Velaparthi, U. et al, _ACS Med. Chem. Lett. 2020_, **11**, 172−178.
+
+**Notes:** Recent publication on TGF-R agents based on the diaryl imidazole motif. Contains relevant synthetic strategies and chemistry directed toward orally active drugs. _Although this is targeted for eukaryotic cells, it may be possible to repurpose the scaffold by modifying the pendant groups. Screening this library for antibacterial activity may generate a lead._
