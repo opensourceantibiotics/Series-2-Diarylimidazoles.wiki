@@ -8,4 +8,12 @@
 
 ## Synthesis and Biological Activity of 4,5-Diaryl-imidazoles
 
-[Synthesis and biological activity of vicinal diaryl-substituted 1H-imidazoles](https://doi.org/10.1016/j.tet.2007.02.075) - Bellina, F.; Cauteruccio, S.; Rossi, R. Tetrahedron (2007), 63: 4571-4624. 
+[Synthesis and biological activity of vicinal diaryl-substituted 1H-imidazoles](https://doi.org/10.1016/j.tet.2007.02.075) - Bellina, F.; Cauteruccio, S.; Rossi, R. Tetrahedron (2007), 63: 4571-4624.
+
+[Imidazoles as Promising Scaffolds for Antibacterial Activity: A Review](10.2174/13895575113136660091) - Rani, N.; Sharma, A.; Singh, R., Mini-Reviews in Medicinal Chemistry (2013), 13, 1812-1835
+
+[Synthesis and antibacterial activity of novel and potent DNA gyrase inhibitors with azole ring](https://doi.org/10.1016/j.bmc.2004.08.010) - Tanitame, A.; Oyamada, Y.; Ofuji, K.; Fujimoto, M.; Suzuki, K.; Ueda, T.; Terauchi, H.; Kawasaki, M.; Nagai, K.; Wachi, M.; Yamagishi, J. Bioorg. Med. Chem. (2004), 12, 5515-5524.
+
+[Synthesis and antibacterial activity of a novel series of DNA gyrase inhibitors: 5-[(E)-2-arylvinyl]pyrazoles](https://doi.org/10.1016/j.bmcl.2005.06.103) - Tanitame, A.; Oyamada, Y.; Ofuji, K.; Terauchi, H.; Kawasaki, M.; Wachi, M.; Yamaaguchi, J.-I., Bioorg. Med. Chem. Lett. (2005) 15; 4299-4303. 
+
+[Discovery of BMS-986260, a Potent, Selective, and Orally Bioavailable TGFβR1 Inhibitor as an Immuno-oncology Agent](https://pubs.acs.org/doi/abs/10.1021/acsmedchemlett.9b00552?journalCode=amclct&quickLinkVolume=11&quickLinkPage=172&selectedTab=citation&volume=11) - Velaparthi, U. et al, ACS Med. Chem. Lett. 2020, 11, 172−178.
