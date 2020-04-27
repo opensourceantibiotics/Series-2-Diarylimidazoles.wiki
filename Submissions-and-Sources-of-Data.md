@@ -1,6 +1,6 @@
 # Submissions
 
-When submitting **physical samples** of compounds (synthetic or isolated from natural sources), please provide the following information were applicable:
+When submitting **physical samples** of compounds (synthetic or isolated from natural sources), please provide the following information where applicable:
 
 * Source of compounds- lab book or registry numbers
 * Characterization and experimental details- elemental analysis, LC-MS, other evidence of purity, spectral characterization-NMR, IR, etc (should be added to the [Google doc](https://docs.google.com/document/d/1uZO1TvXbm3wdYuugnJp-YGM4ZkDjaTF-1izKUnvz4f4/edit), keeping formatting consistent as discussed in [#5](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/5))
