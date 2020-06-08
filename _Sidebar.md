@@ -8,7 +8,7 @@
 
 #### [[Synthetic Chemistry]]
 
-#### [[Potency Evaluation]]
+#### [[Potency Evaluation and SAR]]
 
 #### [[Metabolic Clearance Data]]
 
