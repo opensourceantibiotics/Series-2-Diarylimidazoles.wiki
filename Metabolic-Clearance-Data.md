@@ -1,8 +1,10 @@
-## Metabolism of **OSA_000822**
+## Clearance of focused array compounds
 
 A summary of metabolic data on **SB-400868**, **OSA_000822**, and **OSA_000813** is shown below (original reports found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Sources%20of%20Data)). None of these compounds are especially stable, but **OSA_000822** in particular is very highly cleared.
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/FA_metabolism_summary.PNG)
+
+## Predicted metabolism of **OSA_000822**
 
 The [MetaSite metabolism prediction tool](https://www.moldiscovery.com/software/metasite/) was used to evaluate potential metabolic hotspots.
 
