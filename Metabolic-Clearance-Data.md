@@ -1,10 +1,8 @@
 ## Metabolism of **OSA_000822**
 
-The metabolic clearance of lead compound **OSA_000822** was evaluated (original reports found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Sources%20of%20Data)) and found to be very high.
+A summary of metabolic data on **SB-400868**, **OSA_000822**, and **OSA_000813** is shown below (original reports found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Sources%20of%20Data)). None of these compounds are especially stable, but **OSA_000822** in particular is very highly cleared.
 
-MRSA MIC = 2 ug/mL
-
-MLM Clint = 1170 mL/min/kg
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/FA_metabolism_summary.PNG)
 
 The [MetaSite metabolism prediction tool](https://www.moldiscovery.com/software/metasite/) was used to evaluate potential metabolic hotspots.
 
