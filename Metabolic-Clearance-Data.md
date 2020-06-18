@@ -1,6 +1,6 @@
 ## Metabolism of **OSA_000822**
 
-The metabolic clearance of lead compound **OSA_000822** was evaluated and found to be very high.
+The metabolic clearance of lead compound **OSA_000822** was evaluated (original reports found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Sources%20of%20Data)) and found to be very high.
 
 MRSA MIC = 2 ug/mL
 
