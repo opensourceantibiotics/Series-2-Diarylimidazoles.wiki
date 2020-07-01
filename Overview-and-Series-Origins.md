@@ -8,7 +8,7 @@ The series originated in a project run at the University of North Carolina Chape
 _Focused array compounds_
 
 The MIC values (ug/mL) of the 18 compounds synthesized in the initial focused array are shown below.
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array.jpg)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array_ALM.png)
 
 _SAR observations from the focused array compounds_
 * Most potent compound – 5-benzothienyl (**OSA_000822**, MIC = 2 µg/mL)
