@@ -18,6 +18,8 @@ When submitting **virtual compounds** generated computationally, please provide 
 ## Lab Notebooks
 [Dana Klug's ELN](https://au-mynotebook.labarchives.com/share/Dana%2520Klug/MzAwLjN8Njk2ODYvMjMxL1RyZWVOb2RlLzMyMDY2NDA1OTd8NzYyLjM=)
 
+[Ed Tse's ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTIwMi41fDE1MDkvOTI1L1RyZWVOb2RlLzM4MjUwMTQ1OTB8MzA1Mi41)
+
 [Fahima Idiris' ELN](https://au-mynotebook.labarchives.com/share/Fahima%2520Idiris/NTc4LjV8NjQyODkvNDQ1L1RyZWVOb2RlLzIxMzEzMTY2MjJ8MTQ2OC41)
 
 ## Synthetic Chemistry Data
