@@ -44,3 +44,11 @@ CL = HCl salt
 FA = Formic acid salt
 
 TF = TFA salt
+
+## Metabolism/PK Prediction Tools
+
+[SMARTCyp](https://smartcyp.sund.ku.dk/mol_to_som)
+
+[FAME](https://nerdd.zbh.uni-hamburg.de/)
+
+[SwissADME](http://www.swissadme.ch/index.php)
