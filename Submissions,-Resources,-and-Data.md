@@ -9,9 +9,22 @@ When submitting **physical samples** of compounds (synthetic or isolated from na
 
 When submitting **virtual compounds** generated computationally, please provide the following information:
 
-* List program used to generate compound(s)
-* Calculated properties of the compound(s)
+* Program used to generate compound(s)
 * Proposed synthesis for the compound(s) with references to support the synthetic methods
+* Calculated properties of the compound(s) - these can be computed or predicted using the resources below
+
+_Sites of metabolism_
+
+[SMARTCyp](https://smartcyp.sund.ku.dk/mol_to_som)
+
+[FAME](https://nerdd.zbh.uni-hamburg.de/)
+
+_Physicochemical properties_
+
+[SwissADME](http://www.swissadme.ch/index.php)
+
+[DataWarrior](http://www.openmolecules.org/datawarrior/)
+
 
 # Resources
 
@@ -44,11 +57,3 @@ CL = HCl salt
 FA = Formic acid salt
 
 TF = TFA salt
-
-## Metabolism/PK Prediction Tools
-
-[SMARTCyp](https://smartcyp.sund.ku.dk/mol_to_som)
-
-[FAME](https://nerdd.zbh.uni-hamburg.de/)
-
-[SwissADME](http://www.swissadme.ch/index.php)
