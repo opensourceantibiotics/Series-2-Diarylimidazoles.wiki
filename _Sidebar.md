@@ -2,7 +2,7 @@
 
 #### [[Overview and Series Origins]]
 
-#### [[Submissions and Sources of Data]]
+#### [[Submissions, Resources, and Data]]
 
 #### [[Surrounding Chemical Space and Literature]]
 
