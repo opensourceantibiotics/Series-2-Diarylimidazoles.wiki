@@ -11,7 +11,7 @@ When submitting **virtual compounds** generated computationally, please provide 
 
 * Program used to generate compound(s)
 * Proposed synthesis for the compound(s) with references to support the synthetic methods
-* Calculated properties of the compound(s) - these can be computed or predicted using the resources below
+* Predicted physicochemical properties and sites of metabolism (can be generated using the resources linked below)
 
 _Sites of metabolism_
 
