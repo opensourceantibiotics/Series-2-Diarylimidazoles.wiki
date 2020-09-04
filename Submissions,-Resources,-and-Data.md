@@ -25,6 +25,7 @@ _Physicochemical properties_
 
 [DataWarrior](http://www.openmolecules.org/datawarrior/)
 
+There are more details on the [Computational Chemistry Tools Page](https://github.com/opensourceantibiotics/murligase/wiki/CompChem-Tools).
 
 # Resources
 
