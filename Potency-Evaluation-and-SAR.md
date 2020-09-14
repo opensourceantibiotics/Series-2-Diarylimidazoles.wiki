@@ -1,10 +1,21 @@
-## Focused array
+## Screening protocol
 
-Update Sep 11 2020: A benzodioxole ring system in the top position (blue) appears to kill potency but this is pending further confirmation
+The original focused array was screened for ESKAPE activity at COADD (more information [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/wiki/Overview-and-Series-Origins) and detailed protocols found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/HC_CO-ADD%20Procedures%20and%20Materials_July2018_82.pdf)). Follow-up compounds were screened for MRSA activity by Paul Stapleton at UCL.
 
-The original focused array was screened for ESKAPE activity at COADD (detailed protocols found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/HC_CO-ADD%20Procedures%20and%20Materials_July2018_82.pdf)). The compounds were inactive against all pathogens except MRSA. The MRSA MICs (ug/ml) of the focused array compounds are shown below.
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Overview/Focused_array.jpg)
+## SAR Tables
 
-## Future screening and synthetic targets
+_Last updated: Sept. 14, 2020_
 
-Future MIC evaluation will be conducted at UCL. Discussion about target follow-up compounds can be found at the relevant Issues ([#7](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/7), [#8](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/8), [#14](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/14)) and a compilation of suggestions from @AlvaroLor, who synthesized the focused array, can be found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Misc%20Contributions/ALM_proposed.pdf).
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/NW_9-14-2020.PNG)
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SW_9-14-2020.PNG)
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Core_9-14-2020.PNG)
+
+## Relevant Discussion
+
+Initial discussion about target follow-up compounds: Issues ([#7](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/7), [#8](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/8), [#14](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/14)). A compilation of suggestions from @AlvaroLor, who synthesized the focused array, can be found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Misc%20Contributions/ALM_proposed.pdf).
+
+First round MRSA results: Issue [#25](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/25).
+
+See also: [Meetings](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues?q=is%3Aissue+is%3Aopen+label%3AMeeting) and [biological data](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues?q=is%3Aissue+is%3Aopen+label%3A%22Biological+Data%22).
