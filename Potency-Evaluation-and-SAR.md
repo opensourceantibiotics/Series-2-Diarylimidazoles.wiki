@@ -1,6 +1,6 @@
 ## Screening protocol
 
-The original focused array was screened for ESKAPE activity at COADD (more information [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/wiki/Overview-and-Series-Origins) and detailed protocols found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/HC_CO-ADD%20Procedures%20and%20Materials_July2018_82.pdf)). Follow-up compounds were screened for MRSA activity by Paul Stapleton at UCL.
+The original focused array was screened for ESKAPE activity at COADD (more information [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/wiki/Overview-and-Series-Origins) and detailed protocols found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/HC_CO-ADD%20Procedures%20and%20Materials_July2018_82.pdf)). Follow-up compounds were screened for MRSA activity by Paul Stapleton at UCL. All MIC values are in units of ug/mL.
 
 ## SAR Tables
 
