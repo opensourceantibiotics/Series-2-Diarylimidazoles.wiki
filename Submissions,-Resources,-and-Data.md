@@ -13,6 +13,8 @@ When submitting **virtual compounds** generated computationally, please provide 
 * Proposed synthesis for the compound(s) with references to support the synthetic methods
 * Predicted physicochemical properties and sites of metabolism (can be generated using the resources linked below)
 
+# Resources
+
 _Sites of metabolism_
 
 [SMARTCyp](https://smartcyp.sund.ku.dk/mol_to_som)
@@ -26,8 +28,6 @@ _Physicochemical properties_
 [DataWarrior](http://www.openmolecules.org/datawarrior/)
 
 There are more details on the [Computational Chemistry Tools Page](https://github.com/opensourceantibiotics/murligase/wiki/CompChem-Tools).
-
-# Resources
 
 ## Lab Notebooks
 [Dana Klug's ELN](https://au-mynotebook.labarchives.com/share/Dana%2520Klug/MzAwLjN8Njk2ODYvMjMxL1RyZWVOb2RlLzMyMDY2NDA1OTd8NzYyLjM=)
