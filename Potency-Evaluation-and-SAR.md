@@ -6,11 +6,11 @@ The original focused array was screened for ESKAPE activity at COADD (more infor
 
 _Last updated: Sept. 14, 2020_
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/NW_9-14-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/NW_9-14-2020.PNG)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SW_9-14-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SW_9-14-2020.PNG)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Core_9-14-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/Core_9-14-2020.PNG)
 
 ## Relevant Discussion
 
