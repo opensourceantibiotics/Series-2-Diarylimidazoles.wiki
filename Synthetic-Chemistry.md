@@ -7,7 +7,7 @@ Detailed synthetic protocols can be found [here.](https://github.com/opensourcea
 
 ## Other Routes
 
-Related [imidazopyridines synthesized by DNDi](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/27) were made using a one-pot procedure illustrated in the scheme below. General experimental procedures for this route can be found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Synthetic%20Chemistry/Imidazopyridine%20one-pot%20procedure.docx). 
+Related [imidazopyridines pursued by DNDi](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/27) were made using a one-pot procedure illustrated in the scheme below. General experimental procedures for this route can be found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Synthetic%20Chemistry/Imidazopyridine%20one-pot%20procedure.docx). 
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Synthetic%20Chemistry/Imidazopyridne%20one%20pot%20scheme.jpg)
 
