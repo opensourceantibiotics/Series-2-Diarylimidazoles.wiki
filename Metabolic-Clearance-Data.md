@@ -1,3 +1,9 @@
+## First round Monash data
+
+All clearance data for the project to date is summarized in the table below. In the first round, **SB-400868** and two focused array compounds were evaluated in MLM and RLM at UNC (see below - "Clearance of focused array compounds"). In the second round, these compounds and two additional ones were evaluated in HLM and RLM at Monash University (discussion [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/13)). 
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Mic_data_25-9-2020.PNG)
+
 ## Clearance of focused array compounds
 
 A summary of metabolic data on **SB-400868**, **OSA_000822**, and **OSA_000813** is shown below (original reports found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Sources%20of%20Data)). None of these compounds are especially stable, but **OSA_000822** in particular is very highly cleared.
