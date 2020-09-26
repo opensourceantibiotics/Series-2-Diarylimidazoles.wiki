@@ -18,7 +18,7 @@ Thiophenes in particular are prone to CYP-mediated oxidation and the creation of
 
 Currently, there is funding available for: 
 
-* _In vitro_ microsomal clearance assays and kinetic solubility assays for **9 compounds**. (As of Sept 2020, five of these slots have been taken.)
+* _In vitro_ microsomal clearance assays and kinetic solubility assays for **9 compounds**. (As of Sept 2020, five of these slots have been used.)
 * _In vivo_ PK studies measuring %F, half-life, Vd, and clearance for **1 compound** with _iv_ and _po_ administration.
 
 These assays will be performed at Monash University. 
