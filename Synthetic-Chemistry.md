@@ -5,7 +5,7 @@ The synthesis of the members of the [original focused array](https://github.com/
 
 Detailed synthetic protocols can be found [here.](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/Procedures%20ALM-DAI.pdf)
 
-## Other Routes
+## DNDI
 
 Related [imidazopyridines pursued by DNDi](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/27) were made using a one-pot procedure illustrated in the scheme below. General experimental procedures for this route can be found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Synthetic%20Chemistry/Imidazopyridine%20one-pot%20procedure.docx). 
 
