@@ -22,3 +22,5 @@ Currently, there is funding available for:
 * _In vivo_ PK studies measuring %F, half-life, Vd, and clearance for **1 compound** with _iv_ and _po_ administration.
 
 These assays will be performed at Monash University. 
+
+Note that there was a discussion about standard units [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/41#issuecomment-732892555). (The units differ between Monash and UNC)
