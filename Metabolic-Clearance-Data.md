@@ -23,4 +23,4 @@ Currently, there is funding available for:
 
 These assays will be performed at Monash University. 
 
-Note that there was a discussion about standard units [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/41#issuecomment-732892555). (The units differ between Monash and UNC)
+Note that there was a discussion about standard units [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/41#issuecomment-732892555). The units apparently differ between Monash and UNC, but the numbers are saying equivalent things, since the units denote a slightly different meaning (in vitro vs extrapolated in vivo experiment).
