@@ -6,6 +6,8 @@
 * CHEMBL Compound Report Card: www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1909377/
 * An easily-readable Google sheet containing kinase inhibition data for this compound can be found [here](https://docs.google.com/spreadsheets/d/1vmuuHmVEFXVl3C734Z8lfY3BIxRB7sF9o81r381wBQE/edit?usp=sharing) (all data exported from CHEMBL). The only kinase showing >30% inhibition at 1 uM is CK1a.
 
+As synthetic chemistry proceeds, it is important to perform additional literature searches should we approach potential scaffold hops.
+
 ## Synthesis and Biological Activity of 4,5-Diaryl-imidazoles
 
 1. [Synthesis and biological activity of vicinal diaryl-substituted 1H-imidazoles](https://doi.org/10.1016/j.tet.2007.02.075) - Bellina, F.; Cauteruccio, S.; Rossi, R. _Tetrahedron_, 2007, **63**, 4571-4624.
