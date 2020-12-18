@@ -1,17 +1,18 @@
 # Submissions
 
-When submitting **physical samples** of compounds (synthetic or isolated from natural sources), please provide the following information where applicable:
+If you would like to submit **physical samples** of compounds to be tested, please fill out the [compound donation spreadsheet]( https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sample%20Contributions/Sample%20contributions.xlsx) and upload it through the [submission Google form]( https://docs.google.com/forms/d/e/1FAIpQLSfiAgyVV_KMVflZoXvulEPHYio7wAgUeiTBqrA9iUMz9EKlNQ/viewform?usp=sf_link). Donations of physical samples to OSA are subject to the license terms outlined below.
 
-* Source of compounds- lab book or registry numbers
-* Characterization and experimental details- elemental analysis, LC-MS, other evidence of purity, spectral characterization-NMR, IR, etc (should be added to the [Google doc](https://docs.google.com/document/d/1uZO1TvXbm3wdYuugnJp-YGM4ZkDjaTF-1izKUnvz4f4/edit), keeping formatting consistent as discussed in [#5](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/5))
-* Prior biological characterization- if any
-* Number of steps in synthesis from initial precursor
+If you would like to submit **proposed compounds for synthesis**, please fill out the [proposed compound Google form]( https://docs.google.com/forms/d/e/1FAIpQLSeS2l7uVpcvJEX9vpRino2dDAt2aGKwdoyhBJMZjTv5Otus8g/viewform?usp=sf_link). 
 
-When submitting **virtual compounds** generated computationally, please provide the following information:
+**TERMS OF MOLECULE DONATIONS TO OPEN SOURCE ANTIBIOTICS**
 
-* Program used to generate compound(s)
-* Proposed synthesis for the compound(s) with references to support the synthetic methods
-* Predicted physicochemical properties (in particular logP) and sites of metabolism (can be generated using the resources linked below)
+1. Molecules will be used (by the receiver, or any 3rd party to which they are forwarded) only for the purposes of research associated with Open Source Antibiotics, which operates in accordance with the [Six Laws](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565).
+2. All contributions will be publicly acknowledged, and the connection between the contributor and the research outcomes will be maintained, for example through eventual paper co-authorship. Further involvement with OSA is purely voluntary.
+3. Molecules are received as-is. Any known hazards associated with the molecules should be declared by the contributor (e.g. through the provision of an MSDS), but otherwise all compounds will be handled on the assumption that they are toxic.
+4. Contributors will not be held responsible for consequences of the use of the molecules after receipt by Open Source Antibiotics and contributors are not obligated to disclose any subsequent research outcomes associated with the compounds that have been submitted, although further disclosure is not by any means discouraged.
+5. To the best of the submitter's knowledge there are no intellectual property limitations on the research that OSA can perform on the submitted samples. The submitter is free to pursue IP protection for any use of the molecule excluding IP that makes us of OSA data (which is in the public domain).
+6. Submitter is not required to provide further compound once the sample is exhausted, nor is required to disclose information about the compound other than any data relevant to safety. Additional data (e.g. ADME) would, however, be of great value.
+7. To aid the use of the samples it is hoped that NMR spectroscopic and/or LCMS data can be provided as evidence of identity and purity.
 
 # Resources
 
