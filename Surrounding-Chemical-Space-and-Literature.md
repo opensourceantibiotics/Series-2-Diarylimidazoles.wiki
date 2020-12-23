@@ -31,3 +31,6 @@ _The question is why no further studies were done if these compounds were easy t
 5. [Discovery of BMS-986260, a Potent, Selective, and Orally Bioavailable TGFβR1 Inhibitor as an Immuno-oncology Agent](https://pubs.acs.org/doi/abs/10.1021/acsmedchemlett.9b00552?journalCode=amclct&quickLinkVolume=11&quickLinkPage=172&selectedTab=citation&volume=11) - Velaparthi, U. et al, _ACS Med. Chem. Lett. 2020_, **11**, 172−178.
 
 **Notes:** Recent publication on TGF-R agents based on the diaryl imidazole motif. Contains relevant synthetic strategies and chemistry directed toward orally active drugs. _Although this is targeted for eukaryotic cells, it may be possible to repurpose the scaffold by modifying the pendant groups. Screening this library for antibacterial activity may generate a lead._
+
+## N-alkylated 2-(2-Pyridyl)benzimidazoles
+1. [Carbohydrate triazole tethered 2-pyridyl-benzimidazole ligands: Synthesis of their palladium (II) complexes and antimicrobial activities](https://www.sciencedirect.com/science/article/abs/pii/S0020169315003254) - Paper contains both metal complexes and naked molecules 
