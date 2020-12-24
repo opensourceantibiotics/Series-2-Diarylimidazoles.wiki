@@ -34,4 +34,5 @@ _The question is why no further studies were done if these compounds were easy t
 
 ## N-alkylated 2-(2-pyridyl)benzimidazoles (Chris Swain's Scaffold Hop)
 [Carbohydrate triazole tethered 2-pyridyl-benzimidazole ligands: Synthesis of their palladium (II) complexes and antimicrobial activities](https://www.sciencedirect.com/science/article/abs/pii/S0020169315003254) 
+<br>
 "In this study, the ligands have displayed superior antimicrobial activity as compared to their corresponding metal complexes."
