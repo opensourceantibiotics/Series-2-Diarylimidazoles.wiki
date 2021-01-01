@@ -16,7 +16,7 @@ _Last updated: Nov. 25, 2020_
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Singletons_25-11-2020.PNG)
 
-## Relevant Discussion
+## Relevant Discussion(s)
 
 Initial discussion about target follow-up compounds: Issues [#7](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/7), [#8](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/8), and [#14](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/14). A compilation of suggestions from @AlvaroLor, who synthesized the focused array, can be found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Misc%20Contributions/ALM_proposed.pdf).
 
