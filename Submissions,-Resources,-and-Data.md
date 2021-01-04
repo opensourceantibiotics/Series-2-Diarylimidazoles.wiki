@@ -14,6 +14,8 @@ If you would like to submit **proposed compounds for synthesis**, please fill ou
 6. Submitter is not required to provide further compound once the sample is exhausted, nor is required to disclose information about the compound other than any data relevant to safety. Additional data (e.g. ADME) would, however, be of great value.
 7. To aid the use of the samples it is hoped that NMR spectroscopic and/or LCMS data can be provided as evidence of identity and purity.
 
+(terms were discussed in Issues [45](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/45) and [44](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/44))
+
 # Resources
 
 _Sites of metabolism_
