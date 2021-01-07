@@ -6,15 +6,39 @@ If you would like to submit **proposed compounds for synthesis**, please fill ou
 
 **TERMS OF MOLECULE DONATIONS TO OPEN SOURCE ANTIBIOTICS**
 
-1. Molecules will be used (by the receiver, or any 3rd party to which they are forwarded) only for the purposes of research associated with Open Source Antibiotics, which operates in accordance with the [Six Laws](https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cmdc.201900565).
-2. All contributions will be publicly acknowledged, and the connection between the contributor and the research outcomes will be maintained, for example through eventual paper co-authorship. Further involvement with OSA is purely voluntary.
-3. Molecules are received as-is. Any known hazards associated with the molecules should be declared by the contributor (e.g. through the provision of an MSDS), but otherwise all compounds will be handled on the assumption that they are toxic.
-4. Contributors will not be held responsible for consequences of the use of the molecules after receipt by Open Source Antibiotics and contributors are not obligated to disclose any subsequent research outcomes associated with the compounds that have been submitted, although further disclosure is not by any means discouraged.
-5. To the best of the submitter's knowledge there are no intellectual property limitations on the research that OSA can perform on the submitted samples. The submitter is free to pursue IP protection for any use of the molecule excluding IP that makes use of OSA data (which is in the public domain).
-6. Submitter is not required to provide further compound once the sample is exhausted, nor is required to disclose information about the compound other than any data relevant to safety. Additional data (e.g. ADME) would, however, be of great value.
-7. To aid the use of the samples it is hoped that NMR spectroscopic and/or LCMS data can be provided as evidence of identity and purity.
+1. _Acceptable use and future use._
 
-(terms were discussed in Issues [45](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/45) and [44](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/44)) and in [this blog post](https://github.com/mattodd/blog/issues/1).
+Molecules submitted to Open Source Antibiotics (OSA) by contributors will be used (by OSA, or any 3rd party to which they are forwarded) only for the purposes of research associated with OSA, which operates in accordance with the Six Laws.
+
+2. _Ongoing relationship between contributor and OSA._
+
+All contributions will be publicly acknowledged, and the connection between the contributor and the research outcomes will be maintained, for example through eventual paper co-authorship. Involvement by the contributor with OSA following molecule contribution is purely voluntary.
+
+3. _Molecule data._
+
+A molecule is received as-is. Any known hazards associated with the molecules should be declared by the contributor (e.g. through the provision of an MSDS), but otherwise all compounds will be handled on the assumption that they are toxic. To aid the use of the samples it is hoped that NMR spectroscopic and/or LCMS data can be provided as evidence of identity and purity.
+
+4. _Low level of obligation on the contributor._
+
+Contributors:
+i) will not be held responsible for consequences of the use of the molecules after receipt by OSA.
+ii) are not obligated to disclose any subsequent research outcomes associated with the contributed compounds, although further disclosure is encouraged if that would help OSA.
+iii) are not required to provide further compound once the sample is exhausted.
+iv) are not required to disclose information about the compound other than any data relevant to safety. Additional data (e.g. ADME) would, however, be of great value.
+v) are free to pursue IP protection of the compounds or derivatives after donation, though contributors should be aware that all OSA data are placed in the public domain (see the Six Laws in point 1), and
+vi) are free to recommend that people should stop working on a compound should it prove to be possess notable newly-discovered properties.
+
+5. _Obligations on OSA._
+
+OSA is not responsible for the consequences of new "bad" data derived after submission, and is free to disseminate or address any apparent liability discovered and disclosed by the contributor or anyone else.
+
+6. _IP at the time of contribution._
+
+To the best of the contributor's knowledge there are no intellectual property limitations on the research that OSA can perform on the contributed samples.
+
+_"Open Source Antibiotics" is not a legal entity and should be taken to mean those people repeatedly contributing to OSA online in accordance with the Six Laws, and the associated research activity in the public domain._
+
+(Terms were discussed in Issues [45](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/45) and [44](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/44) and in [this blog post](https://github.com/mattodd/blog/issues/1).)
 
 # Resources
 
