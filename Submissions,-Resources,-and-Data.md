@@ -8,7 +8,7 @@ If you would like to submit **proposed compounds for synthesis**, please fill ou
 
 1. _Acceptable use and future use._
 
-Molecules submitted to Open Source Antibiotics (OSA) by contributors will be used (by OSA, or any 3rd party to which they are forwarded) only for the purposes of research associated with OSA, which operates in accordance with the Six Laws.
+Molecules submitted to Open Source Antibiotics (OSA) by contributors will be used (by OSA, or any 3rd party to which they are forwarded) only for the purposes of research associated with OSA, which operates in accordance with the [Six Laws](doi.org/10.1002/cmdc.201900565).
 
 2. _Ongoing relationship between contributor and OSA._
 
