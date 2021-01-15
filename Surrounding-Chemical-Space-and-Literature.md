@@ -1,6 +1,6 @@
 ## **SB-400868** fast facts
 
-* First synthesized by GSK as a part of a series of ALK5 (TGFR1) inhibitors for fibrosis. [Published](https://pubs.acs.org/doi/10.1021/jm010493y) in _J. Med. Chem._
+* First synthesized by GSK as a part of a series of ALK5 (TGFR1) inhibitors for fibrosis, [Callahan _et al._, _J. Med. Chem._ *2002*, _45_, 999–1001](https://pubs.acs.org/doi/10.1021/jm010493y) (DOI: 10.1021/jm010493y). The first author behind this original publication was able to make [some comments about the project](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/4). Essentially the compounds were optimized for Alk-5 kinase inhibition, which quickly took the structures away from the starting point we are using in the OSA project.
 * Included in a computational study looking at a pharmacophore model for ALK inhibitors. [Published](https://www.ncbi.nlm.nih.gov/pubmed/19640613) in _Eur. J. Med. Chem._
 * This compound is included in the Published Kinase Inhibitor Set (PKIS).
 * CHEMBL Compound Report Card: www.ebi.ac.uk/chembl/compound_report_card/CHEMBL1909377/
