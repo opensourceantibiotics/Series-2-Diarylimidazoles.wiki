@@ -32,7 +32,7 @@ _The question is why no further studies were done if these compounds were easy t
 
 **Notes:** Recent publication on TGF-R agents based on the diaryl imidazole motif. Contains relevant synthetic strategies and chemistry directed toward orally active drugs. _Although this is targeted for eukaryotic cells, it may be possible to repurpose the scaffold by modifying the pendant groups. Screening this library for antibacterial activity may generate a lead._
 
-## N-alkylated 2-(2-pyridyl)benzimidazoles (Chris Swain's Scaffold Hop)
+## N-alkylated 2-(2-pyridyl)benzimidazoles (Chris Swain's Scaffold Hop described [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/49))
 
 [Carbohydrate triazole tethered 2-pyridyl-benzimidazole ligands: Synthesis of their palladium (II) complexes and antimicrobial activities](https://www.sciencedirect.com/science/article/abs/pii/S0020169315003254) 
 
