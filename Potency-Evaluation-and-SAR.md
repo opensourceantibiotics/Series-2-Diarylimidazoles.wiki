@@ -4,17 +4,19 @@ The original focused array was screened for ESKAPE activity at COADD (more infor
 
 ## SAR Tables
 
-_Last updated: Nov. 25, 2020_
+_Last updated: Feb. 2, 2021_
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW1_25-11-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW1_11-2-2021.png)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW2_25-11-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW2_11-2-2021.png)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_SW_25-11-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW3_11-2-2021.png)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Core_25-11-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_SW_11-2-2021.png)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Singletons_25-11-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Core_11-2-2021.png)
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Singletons_25-11-2020.png)
 
 ## Relevant Discussion(s)
 
