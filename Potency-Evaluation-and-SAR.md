@@ -26,7 +26,7 @@ First round MRSA results: Issue [#25](https://github.com/opensourceantibiotics/S
 
 Second round MRSA results: Issue [#35](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/35)
 
-Third round MRSA results: Issue [#46](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/46) (TODO: add these results into the SAR tables)
+Third round MRSA results: Issue [#46](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/46) 
 <!-- LINE BREAK -->
 Discussion of UCL vs CO-ADD assay results: See comments of Issue [#32](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/32).
 
