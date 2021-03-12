@@ -2,7 +2,6 @@ So far we have not seen any evidence that inhibition or induction of efflux pump
 
 ![](https://user-images.githubusercontent.com/53487492/108505723-bebf8d80-72af-11eb-94b0-89577453fd3c.png)
 
-
 https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/55
 
-**As we have not fully elucidated the mechanism of action we are not certain if resistance can be achieved via other (passive) mechanisms **
+<b>As we have not fully elucidated the mechanism of action we are not certain if resistance can be achieved via other (passive) mechanisms</b> 
