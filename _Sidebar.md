@@ -16,4 +16,4 @@
 
 #### [[Project Meetings]]
 
-#### [[Efflux-pumps-and-AMR]]
+#### [[Efflux pumps and AMR]]
