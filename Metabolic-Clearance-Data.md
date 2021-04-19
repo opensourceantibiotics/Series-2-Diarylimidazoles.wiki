@@ -16,7 +16,7 @@ The first round of clearance data from Monash U. is summarized in the table belo
 
 ## DNDi compounds
 
-The compounds donated by DNDi/NEU are evaluated for aqueous solubility, PPB, clearance, and LogD.
+The compounds donated by DNDi/NEU have been evaluated for aqueous solubility, PPB, clearance, and LogD.
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/NEU_ADME_19-4-2021.PNG)
 
