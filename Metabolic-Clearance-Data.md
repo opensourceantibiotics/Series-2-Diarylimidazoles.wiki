@@ -14,6 +14,12 @@ Thiophenes in particular are prone to CYP-mediated oxidation and the creation of
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Thiophene_metabolism.jpg)
 
+## DNDi compounds
+
+The compounds donated by DNDi/NEU are evaluated for aqueous solubility, PPB, clearance, and LogD.
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/NEU_ADME_19-4-2021.PNG)
+
 ## Metabolic clearance assays
 
 Currently, there is funding available for: 
