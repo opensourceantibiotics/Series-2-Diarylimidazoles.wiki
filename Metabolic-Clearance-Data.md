@@ -1,9 +1,3 @@
-## First round Monash data
-
-All clearance data for the project to date is summarized in the table below. Prior to OSA work on the series, **SB-400868** and two focused array compounds were evaluated in MLM and RLM at UNC (original reports found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Sources%20of%20Data)). In the first round, these compounds and two additional ones were evaluated in HLM and RLM at Monash University (discussion [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/13) and full report [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/CDCO_UCL_Todd_20_001_Physchem%20and%20metabolism%20(3).pdf)). 
-
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Mic_data_25-9-2020.PNG)
-
 ## Predicted metabolism of **OSA_000822**
 
 The [MetaSite metabolism prediction tool](https://www.moldiscovery.com/software/metasite/) was used to evaluate potential metabolic hotspots.
@@ -13,6 +7,12 @@ The [MetaSite metabolism prediction tool](https://www.moldiscovery.com/software/
 Thiophenes in particular are prone to CYP-mediated oxidation and the creation of metabolites that may react with nucleophiles present in biological systems. In addition to accelerating clearance, the products of these reactions are potentially toxic at high doses ([reference](https://www.ncbi.nlm.nih.gov/pubmed/25014778)). One of the major goals of this project is to address the metabolic liabilities of this compound. Based on known oxidation patterns of thiophenes, we have proposed the following structures as likely metabolites of **OSA_000822**: 
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Thiophene_metabolism.jpg)
+
+## First round Monash data
+
+The first round of clearance data from Monash U. is summarized in the table below. Prior to OSA work on the series, **SB-400868** and two focused array compounds were evaluated in MLM and RLM at UNC (original reports found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Sources%20of%20Data)). In the first round, these compounds and two additional ones were evaluated in HLM and RLM at Monash University (discussion [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/13) and full report [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/CDCO_UCL_Todd_20_001_Physchem%20and%20metabolism%20(3).pdf)). 
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Mic_data_25-9-2020.PNG)
 
 ## DNDi compounds
 
