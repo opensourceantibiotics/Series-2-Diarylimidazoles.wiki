@@ -35,3 +35,4 @@ Note that there was a discussion about standard units [here](https://github.com/
 
 OSA_000821 was screened by Hypha against their PolyCYP and AOX/FMO3 panel, with the major metabolite isolated and characterised. The metabolite was identified to be hydroxylated on the southern-most methylene carbon (characterisation data [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/tree/master/Metabolism) and [here](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTMxNi45fDE1MDkvMTAxMy9UcmVlTm9kZS8yODk1NzMxMjQ5fDMzNDIuODk5OTk5OTk5OTk5Ng==)). This result is in line with the predicted metabolic hotspot for the analogous compound OSA_000822 above.
 
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Hypha_metabolite.jpeg)
