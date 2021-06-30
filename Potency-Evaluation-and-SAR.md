@@ -2,6 +2,10 @@
 
 The original focused array was screened for ESKAPE activity at COADD (more information [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/wiki/Overview-and-Series-Origins) and detailed protocols found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/HC_CO-ADD%20Procedures%20and%20Materials_July2018_82.pdf)). Follow-up compounds were screened for MRSA activity by Paul Stapleton at UCL. MRSA MIC data is UCL unless denoted with * indicating CO-ADD data. VRE MIC data is UCL. All MIC values are in units of ug/mL.
 
+## Summary
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Summary_6-30-2021.jpg)
+
 ## SAR Tables
 
 _Last updated: June 30, 2021_
