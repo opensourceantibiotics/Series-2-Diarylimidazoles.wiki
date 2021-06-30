@@ -1,18 +1,32 @@
 Recorded project meetings can be posted by anyone (i.e. from any account). Use CC-BY licence. Tag with #opensourceantibiotics. Link to relevant Github [repo](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles) and issue. List people on the call.
 
-[Mar 12th 2020](https://www.youtube.com/watch?v=KU_qeTXdZ4Y) related to [Issue 59](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/59)
+[June 4th 2021](https://www.youtube.com/watch?v=yo4mbhmcWYA&ab_channel=MatthewTodd) related to [Issue 74](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/74)
 
-[Mar 5th 2020](https://www.youtube.com/watch?v=PN8QHwtkSaY) related to [Issue 57](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/57)
+[May 21st 2021](https://www.youtube.com/watch?v=-kYlgZGMRCg&ab_channel=MatthewTodd) related to [Issue 72](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/72)
 
-[Feb 19th 2020](https://www.youtube.com/watch?v=-BgRkYcIo14) related to [Issue 56](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/56)
+[May 14th 2021] related to [Issue 71](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/71)
 
-[Feb 5th 2020](https://www.youtube.com/watch?v=XTMo-2LP9rI) related to [Issue 54](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/54)
+GH Update Apr 23rd 2021 related to [Issue 69](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/69)
 
-[Jan 29th 2020](https://www.youtube.com/watch?v=kcfHwfKGJso) related to [Issue 53](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/53)
+[Apr 16th 2021] related to [Issue 68](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/68)
 
-[Jan 22nd 2020](https://www.youtube.com/watch?v=CVi0pR69_B4) related to [Issue 52](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/52)
+[Mar 26th 2021] related to [Issue 65](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/65)
 
-[Jan 15th 2020](https://www.youtube.com/watch?v=GVAmpkCqUUA) related to [Issue 51](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/51)
+[Mar 19th 2021](https://www.youtube.com/watch?v=jk_pSWTfQPU&ab_channel=MatthewTodd) related to [Issue 61](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/61)
+
+[Mar 12th 2021](https://www.youtube.com/watch?v=KU_qeTXdZ4Y) related to [Issue 59](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/59)
+
+[Mar 5th 2021](https://www.youtube.com/watch?v=PN8QHwtkSaY) related to [Issue 57](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/57)
+
+[Feb 19th 2021](https://www.youtube.com/watch?v=-BgRkYcIo14) related to [Issue 56](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/56)
+
+[Feb 5th 2021](https://www.youtube.com/watch?v=XTMo-2LP9rI) related to [Issue 54](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/54)
+
+[Jan 29th 2021](https://www.youtube.com/watch?v=kcfHwfKGJso) related to [Issue 53](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/53)
+
+[Jan 22nd 2021](https://www.youtube.com/watch?v=CVi0pR69_B4) related to [Issue 52](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/52)
+
+[Jan 15th 2021](https://www.youtube.com/watch?v=GVAmpkCqUUA) related to [Issue 51](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/51)
 
 [Dec 18th 2020](https://www.youtube.com/watch?v=va_5waLqUiQ) related to [Issue 49](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/49)
 
