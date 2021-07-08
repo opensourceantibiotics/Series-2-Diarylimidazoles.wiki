@@ -1,4 +1,4 @@
-The series originated in a project run at the University of North Carolina Chapel Hill (Bill Zuercher, Álvaro Lorente Macías).
+The series originated in a project from the University of North Carolina Chapel Hill (Bill Zuercher, Álvaro Lorente Macías).
 
 ## Early SAR elaboration and screening
 
