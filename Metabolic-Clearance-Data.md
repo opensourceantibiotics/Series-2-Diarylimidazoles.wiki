@@ -14,6 +14,12 @@ The first round of clearance data from Monash U. is summarized in the table belo
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/Mic_data_25-9-2020.PNG)
 
+## ADME data (June 2021)
+
+A subset of compounds were evaluated against a full ADME panel (LogD, aq. solubility, HLM Clint, rat hep. Clint, and PPB. Discussion of the results may be found at [Issue #80](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/80), [#81](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/81), and [#82](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/82).
+
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Metabolism/ADME_Results_6-23-2021.jpg)
+
 ## DNDi compounds
 
 The compounds donated by DNDi/NEU have been evaluated for aqueous solubility, PPB, clearance, and LogD.
