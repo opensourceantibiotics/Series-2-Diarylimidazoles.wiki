@@ -87,3 +87,7 @@ CL = HCl salt
 FA = Formic acid salt
 
 TF = TFA salt
+
+## Presentations
+
+[D. Klug EFMC-ISMC 2021 Poster](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Misc%20Contributions/Klug_EFMC2021_Poster.pdf)
