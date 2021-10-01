@@ -1,5 +1,17 @@
 Recorded project meetings can be posted by anyone (i.e. from any account). Use CC-BY licence. Tag with #opensourceantibiotics. Link to relevant Github [repo](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles) and issue. List people on the call.
 
+[August 6th 2021](https://www.youtube.com/watch?v=k6OJxJQp1jc&ab_channel=MatthewTodd) related to [Issue 87](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/87)
+
+[July 23rd 2021](https://www.youtube.com/watch?v=BaPVY4_M_r8&ab_channel=MatthewTodd) related to [Issue 83](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/83)
+
+[July 16th 2021](https://www.youtube.com/watch?v=c3jA1K3du2g&ab_channel=MatthewTodd) related to [Issue 82](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/82)
+
+[July 2nd 2021](https://www.youtube.com/watch?v=JrcD9sHzfpI&ab_channel=MatthewTodd) related to [Issue 81](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/81)
+
+[June 25th 2021](https://www.youtube.com/watch?v=DpXNbXOZ5xs&ab_channel=MatthewTodd) related to [Issue 79](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/79)
+
+[June 18th 2021](https://www.youtube.com/watch?v=TPksEpPvYe0&ab_channel=MatthewTodd) related to [Issue 77](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/77)
+
 [June 4th 2021](https://www.youtube.com/watch?v=yo4mbhmcWYA&ab_channel=MatthewTodd) related to [Issue 74](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/74)
 
 [May 21st 2021](https://www.youtube.com/watch?v=-kYlgZGMRCg&ab_channel=MatthewTodd) related to [Issue 72](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/72)
