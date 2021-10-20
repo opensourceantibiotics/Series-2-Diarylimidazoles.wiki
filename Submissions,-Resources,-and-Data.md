@@ -65,6 +65,8 @@ There are more details on the [Computational Chemistry Tools Page](https://githu
 
 [Fahima Idiris' ELN](https://au-mynotebook.labarchives.com/share/Fahima%2520Idiris/NTc4LjV8NjQyODkvNDQ1L1RyZWVOb2RlLzIxMzEzMTY2MjJ8MTQ2OC41)
 
+[Giada Sabatino's ELN](https://uk-mynotebook.labarchives.com/share/Giada%2520Sabatino/MC4wfDcyNzYvMC9UcmVlTm9kZS8xMzE2MDQyNDg4fDAuMA==)
+
 ## Synthetic Chemistry Data
 [Synthetic procedures and characterisation data inherited from Álvaro Lorente Macías](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Sources%20of%20Data/Procedures%20ALM-DAI.pdf)
 
