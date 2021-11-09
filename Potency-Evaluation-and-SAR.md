@@ -4,43 +4,45 @@ The original focused array was screened for ESKAPE activity at COADD (more infor
 
 ## Summary
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Summary_6-30-2021.jpg)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/Summary_9-11-21.jpg)
 
 ## SAR Tables
 
-_Last updated: June 30, 2021_
+_Last updated: Nov 9, 2021_
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW1_11-2-2021.png)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/NW1_9-11-21.jpg)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW2_11-2-2021.png)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/NW2_9-11-21.jpg)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_NW3_30-6-2021.jpg)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SW_9-11-21.jpg)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_SW_11-2-2021.png)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/Core_9-11-21.jpg)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Core_6-30-2021.jpg)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/Linker1_9-11-21.jpg)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Benzimidazoles_6-30-2021.jpg)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/Linker2_9-11-21.jpg)
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_N-alkyl_6-30-2021.jpg)
+Misc. compounds tested, but found to be inactive (MRSA, VRE MIC >32):
 
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Singletons_25-11-2020.png)
-
-![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR_Singletons_25-11-2020.PNG)
+![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/Misc_9-11-21.jpg)
 
 ## Relevant Discussion(s)
 
 Initial discussion about target follow-up compounds: Issues [#7](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/7), [#8](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/8), and [#14](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/14). A compilation of suggestions from @AlvaroLor, who synthesized the focused array, can be found [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Misc%20Contributions/ALM_proposed.pdf).
 
-First round MRSA results (Sept 2020): Issue [#25](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/25).
+MRSA results Sept 2020: Issue [#25](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/25).
 
-Second round MRSA results (Oct 2020): Issue [#35](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/35)
+MRSA results Oct 2020: Issue [#35](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/35)
 
-Third round MRSA results (Dec 2020): Issue [#46](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/46) 
+MRSA results Dec 2020: Issue [#46](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/46) 
 
-Fourth round MRSA results (Feb 2021): Issue [#48](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/48)
+MRSA results Feb 2021: Issue [#48](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/48)
 
-Fifth round MRSA results (June 2021): Issue [#76](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/76)
+MRSA results June 2021: Issue [#76](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/76)
+
+MRSA results Sept 2021: Issue [#92](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/92)
+
+MRSA results Nov 2021: Issue [#99](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/99). Includes vancomycin as positive control.
 <!-- LINE BREAK -->
 Discussion of UCL vs CO-ADD assay results: See comments of Issue [#32](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/32).
 
