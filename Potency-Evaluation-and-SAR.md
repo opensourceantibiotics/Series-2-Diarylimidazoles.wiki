@@ -42,7 +42,7 @@ Initial discussion about target follow-up compounds: Issues [#7](https://github.
 
 [MRSA results Sept 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/92)
 
-[MRSA results Nov 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/99). Includes vancomycin as positive control.
+[MRSA results Nov 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/99) (includes vancomycin as positive control)
 <!-- LINE BREAK -->
 Discussion of UCL vs CO-ADD assay results: See comments of Issue [#32](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/32).
 
