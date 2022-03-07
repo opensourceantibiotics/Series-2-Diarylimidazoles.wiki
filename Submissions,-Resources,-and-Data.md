@@ -59,6 +59,9 @@ _Physicochemical properties_
 There are more details on the [Computational Chemistry Tools Page](https://github.com/opensourceantibiotics/murligase/wiki/CompChem-Tools).
 
 ## Lab Notebooks
+
+[Daniel Gedder's ELN](https://uk-mynotebook.labarchives.com/share/Daniel%2520Gedder/MC4wfDE1MjA3LzAvVHJlZU5vZGUvMzY1NjQ3MzYwNXwwLjA=)
+
 [Dana Klug's ELN](https://au-mynotebook.labarchives.com/share/Dana%2520Klug/MzAwLjN8Njk2ODYvMjMxL1RyZWVOb2RlLzMyMDY2NDA1OTd8NzYyLjM=)
 
 [Ed Tse's ELN](https://au-mynotebook.labarchives.com/share/Edwin%2520Tse/MTIwMi41fDE1MDkvOTI1L1RyZWVOb2RlLzM4MjUwMTQ1OTB8MzA1Mi41)
