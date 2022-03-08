@@ -10,6 +10,8 @@
 
 #### [[Potency Evaluation and SAR]]
 
+#### [[Potency Evaluation Against Other Pathogens]]
+
 #### [[Toxicity]]
 
 #### [[Metabolic Clearance Data]]
