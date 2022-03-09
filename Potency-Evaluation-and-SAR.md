@@ -43,6 +43,8 @@ Initial discussion about target follow-up compounds: Issues [#7](https://github.
 
 [MRSA results Feb 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/48)
 
+[Planning March-April 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/66)
+
 [MRSA results June 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/76)
 
 [MRSA results Sept 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/92)
