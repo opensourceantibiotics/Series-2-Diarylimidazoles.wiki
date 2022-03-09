@@ -83,6 +83,8 @@ There are more details on the [Computational Chemistry Tools Page](https://githu
 All OSA series 2 compounds should be assigned an OSA ID and added to the master sheet. Once evaluated, biological data for series 2 compounds should be summarised in a separate tab. 
 Link to the relevant discussion [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/1#issuecomment-603882004).
 
+The Google sheet is not indexed by Google, ironically. Meaning that searching for molecules in the Master List is likely not to bring up results from the List. To fix this, Chris Swain set up an automatic export of the list to a static page that is indexed. Described [here](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/98#issuecomment-949463491) and exists [here](https://opensourceantibiotics.github.io/murligase/CompChemTools/ForIndexing/OSA_data.html).
+
 **Salt and batch codes**: Compounds with the same _parent SMILES_ have the same OSA number (i.e., OSA_000001). Salt codes are below; more may be added as needed. Batch codes are assigned sequentially to identical compounds. (So for example, if compound OSA_000001 was synthesized three times, once as an HCl salt and twice as the free base, the batch codes would be: OSA_000001_XX_01; OSA_000001_XX_02; and OSA_000001_CL_01).
 
 XX = No salt; free acid or base
