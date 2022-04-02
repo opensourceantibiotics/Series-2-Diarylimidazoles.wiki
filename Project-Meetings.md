@@ -1,5 +1,7 @@
 Recorded project meetings can be posted by anyone (i.e. from any account). Use CC-BY licence. Tag with #opensourceantibiotics. Link to relevant Github [repo](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles) and issue. List people on the call.
 
+Videos of Open Source Antibiotics meeting may be found at https://tinyurl.com/OSAmeets.
+
 [August 6th 2021](https://www.youtube.com/watch?v=k6OJxJQp1jc&ab_channel=MatthewTodd) related to [Issue 87](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/87)
 
 [July 23rd 2021](https://www.youtube.com/watch?v=BaPVY4_M_r8&ab_channel=MatthewTodd) related to [Issue 83](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/83)
