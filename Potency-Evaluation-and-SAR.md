@@ -8,7 +8,7 @@ The original focused array was screened for ESKAPE activity at COADD (more infor
 
 ## SAR Tables
 
-_Last updated: March, 2022_
+_Last updated: June, 2022_
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/NW1_9-11-21.jpg)
 
@@ -29,6 +29,10 @@ Misc. compounds tested, but found to be inactive (MRSA, VRE MIC >32):
 MRSA Potency Assay and Results Jan 2022
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/SAR-January-2022.jpeg)
+
+MRSA Potency Assay and Results Jun 2022
+
+![osa_meeting10-06-22](https://user-images.githubusercontent.com/88835924/173350133-d3a6bd06-62ce-4300-8b42-d87ddf26ac72.jpg)
 
 
 ## Relevant Discussion(s)
@@ -52,6 +56,10 @@ Initial discussion about target follow-up compounds: Issues [#7](https://github.
 [MRSA results Nov 2021](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/99) (includes vancomycin as positive control)
 
 [MRSA results Jan 2022](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/109)
+
+[MRSA results Jun 2022](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/112)
+
+
 
 <!-- LINE BREAK -->
 Discussion of UCL vs CO-ADD assay results: See comments of Issue [#32](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/32).
