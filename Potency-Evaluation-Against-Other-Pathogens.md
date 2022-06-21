@@ -16,8 +16,10 @@ SI tables are below. Most have SI <10 (red), indicating a very narrow window bet
 
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/Bio%20Eval%20Vs%20Other%20Pathogens/2021/126666730-8c264655-cc4c-43ac-988b-69046e46bf91.png)
 
+![Trypanossoma results](https://user-images.githubusercontent.com/88835924/174777655-65583c2e-025a-4256-b595-b3a1eabc1679.jpg)
 
-_Last updated: March, 2022_
+
+_Last updated: June, 2022_
 
 ## Initial discussion
 
