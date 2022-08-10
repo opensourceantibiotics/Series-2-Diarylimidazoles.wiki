@@ -34,6 +34,9 @@ MRSA Potency Assay and Results Jun 2022
 
 ![osa_meeting10-06-22](https://user-images.githubusercontent.com/88835924/173350133-d3a6bd06-62ce-4300-8b42-d87ddf26ac72.jpg)
 
+MRSA Potency Assay and Results August 2022
+
+![pydineindazole](https://user-images.githubusercontent.com/88835924/183919560-8fa94dec-75ac-462a-9e00-ba060d0626db.jpg)
 
 ## Relevant Discussion(s)
 
