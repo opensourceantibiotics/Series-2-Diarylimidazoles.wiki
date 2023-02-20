@@ -24,6 +24,8 @@ _Last updated: June, 2022_
 
 Misc. compounds tested, but found to be inactive (MRSA, VRE MIC >32):
 
+**The purity of compounds 866 and 867 are questionable and the biological results are to be excluded.**
+
 ![](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/blob/master/SAR/Misc_9-11-21.jpg)
 
 MRSA Potency Assay and Results Jan 2022
