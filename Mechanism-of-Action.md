@@ -38,3 +38,12 @@ led to the identification of the proteins below as being of interest as possible
 ### Discussion
 
 Discussion of these results and next steps may be found at [#15](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/15) and [#53](https://github.com/opensourceantibiotics/Series-2-Diarylimidazoles/issues/53)
+
+The data from the proteomics work done at UNC may be found as follows:
+
+ProteomeXchange title: Kinase Selectivity Profiling of anti-MRSA Diarylimidazoles in HEK293 Cells
+ ProteomeXchange accession: PXD040208
+ PubMed ID: 37991879
+ Publication DOI: Not applicable
+ Project Webpage: http://www.ebi.ac.uk/pride/archive/projects/PXD040208
+ FTP Download: https://ftp.pride.ebi.ac.uk/pride/data/archive/2024/01/PXD040208
